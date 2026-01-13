@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leon — Artist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Darker+Grotesque:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Cursor follower -->
+    <div class="cursor-dot"></div>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-left">
+            <a href="#home" class="artist-name">Leon</a>
+        </div>
+        <div class="nav-right">
+            <a href="#works" class="nav-link">Works</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">Painting</span>
+                    <span class="title-line">Light &</span>
+                    <span class="title-line">Shadow</span>
+                </h1>
+                <p class="hero-subtitle">Contemporary works by Leon</p>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Work -->
+    <section id="works" class="featured-section">
+        <div class="section-number">01</div>
+        <div class="featured-container">
+            <div class="featured-artwork">
+                <div class="artwork-frame">
+                    <img src="artwork-1.jpg" alt="Featured artwork by Leon" class="artwork-image" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%221000%22%3E%3Cdefs%3E%3ClinearGradient id=%22grad%22 x1=%220%25%22 y1=%220%25%22 x2=%22100%25%22 y2=%22100%25%22%3E%3Cstop offset=%220%25%22 style=%22stop-color:%23e8ddd3;stop-opacity:1%22 /%3E%3Cstop offset=%22100%25%22 style=%22stop-color:%23d4c5b9;stop-opacity:1%22 /%3E%3C/linearGradient%3E%3C/defs%3E%3Crect fill=%22url(%23grad)%22 width=%22800%22 height=%221000%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%22%23a69885%22 font-family=%22Georgia,serif%22 font-size=%2224%22 font-style=%22italic%22%3EArtwork I%3C/text%3E%3C/svg%3E'">
+                </div>
+                <div class="artwork-meta">
+                    <div class="artwork-info-left">
+                        <h2 class="artwork-title">Untitled, 2024</h2>
+                        <p class="artwork-medium">Oil on canvas</p>
+                    </div>
+                    <div class="artwork-info-right">
+                        <p class="artwork-dimensions">120 × 90 cm</p>
+                    </div>
+                </div>
+            </div>
+            <div class="collection-note">
+                <p>First in a series exploring materiality and light. More works forthcoming.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="section-number">02</div>
+        <div class="about-container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2 class="section-title">About</h2>
+                    <div class="about-text">
+                        <p>Leon is a contemporary painter whose practice investigates the relationship between light, color, and spatial perception. Working primarily in oil, Leon's canvases become meditative spaces where form emerges from careful observation.</p>
+                        <p>Based in [Location], Leon's work has been shaped by an ongoing dialogue with the natural world and the built environment. Each painting is an attempt to capture the ephemeral — those fleeting moments when light transforms the ordinary into something transcendent.</p>
+                        <p class="about-note">Currently developing a new body of work for 2025.</p>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="artist-photo-frame">
+                        <div class="artist-photo-placeholder">
+                            <!-- Artist photo would go here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-number">03</div>
+        <div class="contact-container">
+            <h2 class="section-title">Get in Touch</h2>
+            <div class="contact-content">
+                <p class="contact-intro">For inquiries, commissions, or studio visits</p>
+                <div class="contact-details">
+                    <a href="mailto:leon@example.com" class="contact-email">leon@example.com</a>
+                    <div class="contact-social">
+                        <a href="#" class="social-link">Instagram</a>
+                        <span class="social-divider">/</span>
+                        <a href="#" class="social-link">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <p class="footer-text">© 2024 Leon. All rights reserved.</p>
+            <p class="footer-credit">Website designed with care</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
